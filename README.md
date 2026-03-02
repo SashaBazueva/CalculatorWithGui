@@ -48,5 +48,5 @@
 ---
 
 ## 🖥 Пример работы
-![Пример отображения интерфеса главного окна программы]([https://disk.yandex.ru/i/ktyaIz30gF0AZA](https://sun9-71.userapi.com/s/v1/ig2/b51nAXLVKMvXHrZHpPxe9ShgXqDXnqcFj-k4Q3pHmhCMMpT6p_QQ7jhmx-EJHEIXjR8sch2XTZvXAAE4empwV0zG.jpg?quality=95&as=32x36,48x55,72x82,108x123,160x182,240x273,360x409,480x546,540x614,605x688&from=bu&cs=605x0))
+![Пример отображения интерфеса главного окна программы](https://sun9-47.userapi.com/s/v1/ig2/uIYM0SWWOOgo8LXZ2UfV-wfPG7O90dmBGZkdJ_Hf1PmTxElyM0WsDpp1oPLPS-I-yaqVdNI1VCpHfT9vd8CxWvDb.jpg?quality=95&as=32x35,48x53,72x80,108x120,160x177,240x266,360x399,480x532,540x599,622x690&from=bu&cs=622x0)
 ![Пример работы программы](https://disk.yandex.ru/i/d_4eGFKUP5wmHg)
