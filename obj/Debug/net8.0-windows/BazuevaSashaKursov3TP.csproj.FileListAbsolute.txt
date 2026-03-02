@@ -1,0 +1,16 @@
+C:\Users\sbazu\source\repos\BazuevaSashaKursov3TP\BazuevaSashaKursov3TP\bin\Debug\net8.0-windows\BazuevaSashaKursov3TP.exe
+C:\Users\sbazu\source\repos\BazuevaSashaKursov3TP\BazuevaSashaKursov3TP\bin\Debug\net8.0-windows\BazuevaSashaKursov3TP.deps.json
+C:\Users\sbazu\source\repos\BazuevaSashaKursov3TP\BazuevaSashaKursov3TP\bin\Debug\net8.0-windows\BazuevaSashaKursov3TP.runtimeconfig.json
+C:\Users\sbazu\source\repos\BazuevaSashaKursov3TP\BazuevaSashaKursov3TP\bin\Debug\net8.0-windows\BazuevaSashaKursov3TP.dll
+C:\Users\sbazu\source\repos\BazuevaSashaKursov3TP\BazuevaSashaKursov3TP\bin\Debug\net8.0-windows\BazuevaSashaKursov3TP.pdb
+C:\Users\sbazu\source\repos\BazuevaSashaKursov3TP\BazuevaSashaKursov3TP\obj\Debug\net8.0-windows\BazuevaSashaKursov3TP.Form1.resources
+C:\Users\sbazu\source\repos\BazuevaSashaKursov3TP\BazuevaSashaKursov3TP\obj\Debug\net8.0-windows\BazuevaSashaKursov3TP.csproj.GenerateResource.cache
+C:\Users\sbazu\source\repos\BazuevaSashaKursov3TP\BazuevaSashaKursov3TP\obj\Debug\net8.0-windows\BazuevaSashaKursov3TP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sbazu\source\repos\BazuevaSashaKursov3TP\BazuevaSashaKursov3TP\obj\Debug\net8.0-windows\BazuevaSashaKursov3TP.AssemblyInfoInputs.cache
+C:\Users\sbazu\source\repos\BazuevaSashaKursov3TP\BazuevaSashaKursov3TP\obj\Debug\net8.0-windows\BazuevaSashaKursov3TP.AssemblyInfo.cs
+C:\Users\sbazu\source\repos\BazuevaSashaKursov3TP\BazuevaSashaKursov3TP\obj\Debug\net8.0-windows\BazuevaSashaKursov3TP.csproj.CoreCompileInputs.cache
+C:\Users\sbazu\source\repos\BazuevaSashaKursov3TP\BazuevaSashaKursov3TP\obj\Debug\net8.0-windows\BazuevaSashaKursov3TP.dll
+C:\Users\sbazu\source\repos\BazuevaSashaKursov3TP\BazuevaSashaKursov3TP\obj\Debug\net8.0-windows\refint\BazuevaSashaKursov3TP.dll
+C:\Users\sbazu\source\repos\BazuevaSashaKursov3TP\BazuevaSashaKursov3TP\obj\Debug\net8.0-windows\BazuevaSashaKursov3TP.pdb
+C:\Users\sbazu\source\repos\BazuevaSashaKursov3TP\BazuevaSashaKursov3TP\obj\Debug\net8.0-windows\BazuevaSashaKursov3TP.genruntimeconfig.cache
+C:\Users\sbazu\source\repos\BazuevaSashaKursov3TP\BazuevaSashaKursov3TP\obj\Debug\net8.0-windows\ref\BazuevaSashaKursov3TP.dll
